@@ -1,0 +1,12 @@
+services:
+  ara81:
+    build: .
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    volumes:
+      - ara81_data:/data
+    restart: unless-stopped
+volumes:
+  ara81_data:
